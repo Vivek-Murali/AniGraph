@@ -1,0 +1,1622 @@
+{
+  "telemetry": {
+    "source_id": "anilist",
+    "source_name": "AniList",
+    "category": "analytics_graphql",
+    "target_url": "https://graphql.anilist.co",
+    "fetcher_mode": "Scrapling Fetcher + GraphQL POST",
+    "status": "live",
+    "http_status": 200,
+    "latency_ms": 472.5,
+    "payload_bytes": 30928,
+    "input_records": 40,
+    "accepted_records": 39,
+    "quarantined_records": 0,
+    "skipped_records": 1,
+    "notes": "Queried top 25 (SCORE_DESC) + 15 (TRENDING_DESC); deduplicated 1 overlapping entries.",
+    "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+    "metadata": {
+      "endpoint_type": "graphql",
+      "deduplicated_overlap": 1,
+      "has_errors": false
+    }
+  },
+  "assertions": [
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "154587",
+      "source_url": "https://anilist.co/anime/154587",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Frieren: Beyond Journey’s End",
+      "aliases": [
+        "Frieren: Beyond Journey’s End",
+        "Sousou no Frieren",
+        "葬送のフリーレン",
+        "Frieren at the Funeral",
+        "장송의 프리렌",
+        "Frieren - Oltre la Fine del Viaggio",
+        "คำอธิษฐานในวันที่จากลา Frieren",
+        "Frieren e a Jornada para o Além",
+        "Frieren – Nach dem Ende der Reise",
+        "葬送的芙莉蓮",
+        "Frieren: Más allá del final del viaje",
+        "Frieren en el funeral",
+        "Sōsō no Furīren",
+        "Frieren. U kresu drogi",
+        "Frieren - Pháp sư tiễn táng",
+        "Фрирен, провожающая в последний путь",
+        "فريرن: ما وراء نهاية الرحلة",
+        "Frieren: Tras finalizar el viaje"
+      ],
+      "raw_score": 90.0,
+      "score_scale": "0-100",
+      "normalized_score": 90.0,
+      "rank": 1,
+      "popularity_count": 511174,
+      "media_type": "TV",
+      "episodes": 28,
+      "release_year": 2023,
+      "status": "FINISHED",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "studios": [
+        "MADHOUSE"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 90,
+        "favourites": 58990,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "114129",
+      "source_url": "https://anilist.co/anime/114129",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Gintama: THE VERY FINAL",
+      "aliases": [
+        "Gintama: THE VERY FINAL",
+        "Gintama: THE FINAL",
+        "銀魂 THE FINAL",
+        "กินทามะ THE FINAL"
+      ],
+      "raw_score": 90.0,
+      "score_scale": "0-100",
+      "normalized_score": 90.0,
+      "rank": 2,
+      "popularity_count": 57674,
+      "media_type": "MOVIE",
+      "episodes": 1,
+      "release_year": 2021,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "studios": [
+        "Bandai Namco Pictures"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 90,
+        "favourites": 3390,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "20996",
+      "source_url": "https://anilist.co/anime/20996",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Gintama Season 3",
+      "aliases": [
+        "Gintama Season 3",
+        "Gintama°",
+        "銀魂゜"
+      ],
+      "raw_score": 90.0,
+      "score_scale": "0-100",
+      "normalized_score": 90.0,
+      "rank": 3,
+      "popularity_count": 122447,
+      "media_type": "TV",
+      "episodes": 51,
+      "release_year": 2015,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "studios": [
+        "Bandai Namco Pictures"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 90,
+        "favourites": 6454,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "5114",
+      "source_url": "https://anilist.co/anime/5114",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Fullmetal Alchemist: Brotherhood",
+      "aliases": [
+        "Fullmetal Alchemist: Brotherhood",
+        "Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST",
+        "鋼の錬金術師 FULLMETAL ALCHEMIST",
+        "FMA",
+        "FMAB",
+        "Hagaren",
+        "الخيميائي الفولاذي",
+        "אלכימאי המתכת: אחוות אחים",
+        "Full Metal Alchemist: Brotherhood",
+        "钢之炼金术师 FULLMETAL ALCHEMIST",
+        "แขนกล คนแปรธาตุ: บราเธอร์ฮูด",
+        "Stalowy alchemik: Misja braci",
+        "Сталевий алхімік. Братерство",
+        "Стальной алхимик: Братство"
+      ],
+      "raw_score": 90.0,
+      "score_scale": "0-100",
+      "normalized_score": 90.0,
+      "rank": 4,
+      "popularity_count": 754045,
+      "media_type": "TV",
+      "episodes": 64,
+      "release_year": 2009,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "studios": [
+        "bones"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 90,
+        "favourites": 72094,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "171627",
+      "source_url": "https://anilist.co/anime/171627",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Chainsaw Man – The Movie: Reze Arc",
+      "aliases": [
+        "Chainsaw Man – The Movie: Reze Arc",
+        "Chainsaw Man: Reze-hen",
+        "チェンソーマン レゼ篇",
+        "CSM: Reze-hen",
+        "CSM – The Movie: Reze Arc",
+        "Chainsaw Man – O Filme: Arco da Reze",
+        "Chainsaw Man - La película: El arco de Reze",
+        "Chainsaw Man - Il Film: La Storia di Reze",
+        "Человек-бензопила: Фильм – История Резе",
+        "Людина Бензопила: Арка Резе"
+      ],
+      "raw_score": 90.0,
+      "score_scale": "0-100",
+      "normalized_score": 90.0,
+      "rank": 5,
+      "popularity_count": 263973,
+      "media_type": "MOVIE",
+      "episodes": 1,
+      "release_year": 2025,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror",
+        "Romance",
+        "Supernatural"
+      ],
+      "studios": [
+        "MAPPA"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 90,
+        "favourites": 20385,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "189046",
+      "source_url": "https://anilist.co/anime/189046",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Re:ZERO -Starting Life in Another World- Season 4",
+      "aliases": [
+        "Re:ZERO -Starting Life in Another World- Season 4",
+        "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
+        "Re:ゼロから始める異世界生活 4th season",
+        "Re:ZERO รีเซทชีวิต ฝ่าวิกฤตต่างโลก ซีซั่น 4",
+        "Re:ZERO – Жизнь с нуля в альтернативном мире 4"
+      ],
+      "raw_score": 90.0,
+      "score_scale": "0-100",
+      "normalized_score": 90.0,
+      "rank": 6,
+      "popularity_count": 164585,
+      "media_type": "TV",
+      "episodes": 19,
+      "release_year": 2026,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Psychological",
+        "Romance",
+        "Thriller"
+      ],
+      "studios": [
+        "WHITE FOX"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 90,
+        "favourites": 10456,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "104578",
+      "source_url": "https://anilist.co/anime/104578",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Attack on Titan Season 3 Part 2",
+      "aliases": [
+        "Attack on Titan Season 3 Part 2",
+        "Shingeki no Kyojin Season 3 Part 2",
+        "進撃の巨人 Season３ Part.2",
+        "SnK 3",
+        "AoT 3",
+        "Shingeki no Kyojin Season 3 (2019)",
+        "L'Attaco dei Giganti 3 Parte 2",
+        "L'Attacco dei Giganti - Terza Stagione Parte 2",
+        "מתקפת הטיטאנים עונה 3 חלק 2",
+        "L'Attaque des Titans Saison 3 Partie 2 ",
+        "ผ่าพิภพไททัน ภาค 3 Part 2",
+        "ผ่าพิภพไททัน ภาค 3 พาร์ท 2",
+        "حمله به تایتان فصل 3"
+      ],
+      "raw_score": 90.0,
+      "score_scale": "0-100",
+      "normalized_score": 90.0,
+      "rank": 7,
+      "popularity_count": 632535,
+      "media_type": "TV",
+      "episodes": 10,
+      "release_year": 2019,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "studios": [
+        "WIT STUDIO"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 90,
+        "favourites": 31165,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "182469",
+      "source_url": "https://anilist.co/anime/182469",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "ONE PIECE FAN LETTER",
+      "aliases": [
+        "ONE PIECE FAN LETTER",
+        "ONE PIECE FAN LETTER",
+        "ONE PIECE FAN LETTER"
+      ],
+      "raw_score": 89.0,
+      "score_scale": "0-100",
+      "normalized_score": 89.0,
+      "rank": 8,
+      "popularity_count": 61946,
+      "media_type": "SPECIAL",
+      "episodes": 1,
+      "release_year": 2024,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "studios": [
+        "Toei Animation"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 89,
+        "favourites": 3451,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "9253",
+      "source_url": "https://anilist.co/anime/9253",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Steins;Gate",
+      "aliases": [
+        "Steins;Gate",
+        "Steins;Gate",
+        "シュタインズ・ゲート",
+        "S;G",
+        "סטיינס;גייט",
+        "命运石之门",
+        "Врата;Штейна"
+      ],
+      "raw_score": 89.0,
+      "score_scale": "0-100",
+      "normalized_score": 89.0,
+      "rank": 9,
+      "popularity_count": 615235,
+      "media_type": "TV",
+      "episodes": 24,
+      "release_year": 2011,
+      "status": "FINISHED",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "studios": [
+        "WHITE FOX"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 89,
+        "favourites": 55904,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "21745",
+      "source_url": "https://anilist.co/anime/21745",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Owarimonogatari Second Season",
+      "aliases": [
+        "Owarimonogatari Second Season",
+        "Owarimonogatari (Ge)",
+        "終物語（下）",
+        "Owarimonogatari 2",
+        "End Tale"
+      ],
+      "raw_score": 89.0,
+      "score_scale": "0-100",
+      "normalized_score": 89.0,
+      "rank": 10,
+      "popularity_count": 126457,
+      "media_type": "TV",
+      "episodes": 7,
+      "release_year": 2017,
+      "status": "FINISHED",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "Supernatural"
+      ],
+      "studios": [
+        "Shaft"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 89,
+        "favourites": 7571,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "124194",
+      "source_url": "https://anilist.co/anime/124194",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Fruits Basket The Final Season",
+      "aliases": [
+        "Fruits Basket The Final Season",
+        "Fruits Basket: The Final",
+        "フルーツバスケットThe Final",
+        "Furuba",
+        "Fruba",
+        "フルバ",
+        "Fruits Basket Season 3",
+        "水果篮子 最终季",
+        "เสน่ห์สาวข้าวปั้น ภาค 3",
+        "เสน่ห์สาวข้าวปั้น ภาคสุดท้าย",
+        "Корзинка фруктов: Финал"
+      ],
+      "raw_score": 89.0,
+      "score_scale": "0-100",
+      "normalized_score": 89.0,
+      "rank": 11,
+      "popularity_count": 181724,
+      "media_type": "TV",
+      "episodes": 13,
+      "release_year": 2021,
+      "status": "FINISHED",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Psychological",
+        "Romance",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "studios": [
+        "TMS Entertainment"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 89,
+        "favourites": 11833,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "11061",
+      "source_url": "https://anilist.co/anime/11061",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Hunter x Hunter (2011)",
+      "aliases": [
+        "Hunter x Hunter (2011)",
+        "HUNTER×HUNTER (2011)",
+        "HUNTER×HUNTER (2011)",
+        "ハンター×ハンター",
+        "HxH",
+        "全职猎人",
+        "האנטר האנטר",
+        "ฮันเตอร์ x ฮันเตอร์",
+        "القناص ",
+        "Мисливець X Мисливець"
+      ],
+      "raw_score": 89.0,
+      "score_scale": "0-100",
+      "normalized_score": 89.0,
+      "rank": 12,
+      "popularity_count": 868900,
+      "media_type": "TV",
+      "episodes": 148,
+      "release_year": 2011,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "studios": [
+        "MADHOUSE"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 89,
+        "favourites": 95383,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "15417",
+      "source_url": "https://anilist.co/anime/15417",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Gintama Season 2 Part 2",
+      "aliases": [
+        "Gintama Season 2 Part 2",
+        "Gintama': Enchousen",
+        "銀魂’延長戦",
+        "Gintama' (2012)",
+        "Gintama' Overdrive",
+        "Kintama"
+      ],
+      "raw_score": 89.0,
+      "score_scale": "0-100",
+      "normalized_score": 89.0,
+      "rank": 13,
+      "popularity_count": 86305,
+      "media_type": "TV",
+      "episodes": 13,
+      "release_year": 2012,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "studios": [
+        "Sunrise"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 89,
+        "favourites": 2104,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "2921",
+      "source_url": "https://anilist.co/anime/2921",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Tomorrow's Joe 2",
+      "aliases": [
+        "Tomorrow's Joe 2",
+        "Ashita no Joe 2",
+        "あしたのジョー２",
+        "Rocky Joe 2",
+        "Champion Joe 2"
+      ],
+      "raw_score": 89.0,
+      "score_scale": "0-100",
+      "normalized_score": 89.0,
+      "rank": 14,
+      "popularity_count": 22986,
+      "media_type": "TV",
+      "episodes": 47,
+      "release_year": 1980,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Drama",
+        "Slice of Life",
+        "Sports"
+      ],
+      "studios": [
+        "Tokyo Movie Shinsha"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 89,
+        "favourites": 2300,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "9969",
+      "source_url": "https://anilist.co/anime/9969",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Gintama Season 2",
+      "aliases": [
+        "Gintama Season 2",
+        "Gintama'",
+        "銀魂’",
+        "Gintama (2011)"
+      ],
+      "raw_score": 89.0,
+      "score_scale": "0-100",
+      "normalized_score": 89.0,
+      "rank": 15,
+      "popularity_count": 112636,
+      "media_type": "TV",
+      "episodes": 51,
+      "release_year": 2011,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "studios": [
+        "Sunrise"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 89,
+        "favourites": 2897,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "97889",
+      "source_url": "https://anilist.co/anime/97889",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Gintama Season 4",
+      "aliases": [
+        "Gintama Season 4",
+        "Gintama.",
+        "銀魂。",
+        "Gintama. (2017)",
+        "Gintama.: The Battle on Rakuyo"
+      ],
+      "raw_score": 89.0,
+      "score_scale": "0-100",
+      "normalized_score": 89.0,
+      "rank": 16,
+      "popularity_count": 84746,
+      "media_type": "TV",
+      "episodes": 12,
+      "release_year": 2017,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "studios": [
+        "Bandai Namco Pictures"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 89,
+        "favourites": 2094,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "98478",
+      "source_url": "https://anilist.co/anime/98478",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "March comes in like a lion Season 2",
+      "aliases": [
+        "March comes in like a lion Season 2",
+        "3-gatsu no Lion 2nd Season",
+        "３月のライオン 第2シリーズ",
+        "Sangatsu no Lion 2",
+        "מרץ מגיע כאריה 2"
+      ],
+      "raw_score": 89.0,
+      "score_scale": "0-100",
+      "normalized_score": 89.0,
+      "rank": 17,
+      "popularity_count": 132403,
+      "media_type": "TV",
+      "episodes": 22,
+      "release_year": 2017,
+      "status": "FINISHED",
+      "genres": [
+        "Drama",
+        "Slice of Life"
+      ],
+      "studios": [
+        "Shaft"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 89,
+        "favourites": 9561,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "125367",
+      "source_url": "https://anilist.co/anime/125367",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Kaguya-sama: Love is War -Ultra Romantic-",
+      "aliases": [
+        "Kaguya-sama: Love is War -Ultra Romantic-",
+        "Kaguya-sama wa Kokurasetai: Ultra Romantic",
+        "かぐや様は告らせたい-ウルトラロマンティック-",
+        "Kaguya-sama: Love is War Season 3",
+        "辉夜大小姐想让我告白～天才们的恋爱头脑战～ 3",
+        "辉夜大小姐想让我告白～天才们的恋爱头脑战～ 第三季",
+        "Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen 3",
+        "สารภาพรักกับคุณคางุยะซะดี ๆ ~สงครามประสาทความรักของเหล่าอัจฉริยะ~ ภาค 3",
+        "สารภาพรักกับคุณคางุยะ ซะดี ๆ -อุลตร้า โรแมนติก-",
+        "Kaguya-sama wa Kokurasetai 3rd Season",
+        "Kaguya-sama: Cuộc Chiến Tỏ Tình - Ultra Romantic",
+        "Госпожа Кагуя: в любви как на войне. Ультраромантика",
+        "Nona Kaguya Ingin Ditembak: Ultra Romantic"
+      ],
+      "raw_score": 89.0,
+      "score_scale": "0-100",
+      "normalized_score": 89.0,
+      "rank": 18,
+      "popularity_count": 303128,
+      "media_type": "TV",
+      "episodes": 13,
+      "release_year": 2022,
+      "status": "FINISHED",
+      "genres": [
+        "Comedy",
+        "Psychological",
+        "Romance",
+        "Slice of Life"
+      ],
+      "studios": [
+        "A-1 Pictures"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 89,
+        "favourites": 16134,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "116674",
+      "source_url": "https://anilist.co/anime/116674",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "BLEACH: Thousand-Year Blood War",
+      "aliases": [
+        "BLEACH: Thousand-Year Blood War",
+        "BLEACH: Sennen Kessen-hen",
+        "BLEACH 千年血戦篇",
+        "بليتش: حرب الألف سنة الدموية",
+        "Bleach: La guerre sanglante de mille ans",
+        "BLEACH TYBW"
+      ],
+      "raw_score": 88.0,
+      "score_scale": "0-100",
+      "normalized_score": 88.0,
+      "rank": 19,
+      "popularity_count": 219780,
+      "media_type": "TV",
+      "episodes": 13,
+      "release_year": 2022,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "studios": [
+        "Studio Pierrot"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 88,
+        "favourites": 12615,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "820",
+      "source_url": "https://anilist.co/anime/820",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Legend of the Galactic Heroes",
+      "aliases": [
+        "Legend of the Galactic Heroes",
+        "Ginga Eiyuu Densetsu",
+        "銀河英雄伝説",
+        "LoGH",
+        "LoTGH",
+        "Gin'eiden",
+        "Heldensagen vom Kosmosinsel",
+        "אגדת הגיבורים הגלקטיים"
+      ],
+      "raw_score": 88.0,
+      "score_scale": "0-100",
+      "normalized_score": 88.0,
+      "rank": 20,
+      "popularity_count": 88096,
+      "media_type": "OVA",
+      "episodes": 110,
+      "release_year": 1988,
+      "status": "FINISHED",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "studios": [
+        "Kitty Film",
+        "T.P.O",
+        "K-Factory"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 88,
+        "favourites": 5574,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "176301",
+      "source_url": "https://anilist.co/anime/176301",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "The Apothecary Diaries Season 2",
+      "aliases": [
+        "The Apothecary Diaries Season 2",
+        "Kusuriya no Hitorigoto 2nd Season",
+        "薬屋のひとりごと 第2期",
+        "Die Tagebücher der Apothekerin Season 2",
+        "Diários de uma Apotecária 2ª Temporada",
+        "Монолог фармацевта 2",
+        "Les Carnets de l'apothicaire Saison 2",
+        "Los diarios de la boticaria temporada 2",
+        "Dược sư tự sự",
+        "สืบคดีปริศนา หมอยาตำรับโคมแดง ซีซั่น 2"
+      ],
+      "raw_score": 88.0,
+      "score_scale": "0-100",
+      "normalized_score": 88.0,
+      "rank": 21,
+      "popularity_count": 225928,
+      "media_type": "TV",
+      "episodes": 24,
+      "release_year": 2025,
+      "status": "FINISHED",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "studios": [
+        "TOHO animation STUDIO",
+        "OLM"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 88,
+        "favourites": 11915,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "136430",
+      "source_url": "https://anilist.co/anime/136430",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Vinland Saga Season 2",
+      "aliases": [
+        "Vinland Saga Season 2",
+        "VINLAND SAGA SEASON 2",
+        "ヴィンランド・サガ SEASON2",
+        "Сага о Винланде 2"
+      ],
+      "raw_score": 88.0,
+      "score_scale": "0-100",
+      "normalized_score": 88.0,
+      "rank": 22,
+      "popularity_count": 289812,
+      "media_type": "TV",
+      "episodes": 24,
+      "release_year": 2023,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "studios": [
+        "MAPPA"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 88,
+        "favourites": 16273,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "195604",
+      "source_url": "https://anilist.co/anime/195604",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Black Clover Season 2",
+      "aliases": [
+        "Black Clover Season 2",
+        "Black Clover 2nd Season",
+        "ブラッククローバー 第2期",
+        "ブラクロ"
+      ],
+      "raw_score": 88.0,
+      "score_scale": "0-100",
+      "normalized_score": 88.0,
+      "rank": 23,
+      "popularity_count": 123997,
+      "media_type": "TV",
+      "episodes": 13,
+      "release_year": 2026,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "studios": [
+        "Studio Pierrot"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 88,
+        "favourites": 4559,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "185874",
+      "source_url": "https://anilist.co/anime/185874",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "BLEACH: Thousand-Year Blood War - The Calamity",
+      "aliases": [
+        "BLEACH: Thousand-Year Blood War - The Calamity",
+        "BLEACH: Sennen Kessen-hen - Kashin-tan",
+        "BLEACH 千年血戦篇-禍進譚-",
+        "BLEACH: Thousand-Year Blood War Part 4",
+        "BLEACH 千年血戦篇 第4クール",
+        "BLEACH: Thousand-Year Blood War The Final Season",
+        "BLEACH TYBW"
+      ],
+      "raw_score": 88.0,
+      "score_scale": "0-100",
+      "normalized_score": 88.0,
+      "rank": 24,
+      "popularity_count": 106290,
+      "media_type": "TV",
+      "episodes": 10,
+      "release_year": 2026,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "studios": [
+        "PIERROT FILMS"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 88,
+        "favourites": 5132,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "19",
+      "source_url": "https://anilist.co/anime/19",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Monster",
+      "aliases": [
+        "Monster",
+        "MONSTER",
+        "MONSTER",
+        "モンスター",
+        "מונסטר",
+        "מפלצת",
+        "مونستر",
+        "وحش",
+        "Монстр",
+        "怪物"
+      ],
+      "raw_score": 88.0,
+      "score_scale": "0-100",
+      "normalized_score": 88.0,
+      "rank": 25,
+      "popularity_count": 358155,
+      "media_type": "TV",
+      "episodes": 74,
+      "release_year": 2004,
+      "status": "FINISHED",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Thriller"
+      ],
+      "studios": [
+        "MADHOUSE"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 88,
+        "favourites": 25592,
+        "feed": "top_score"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "191656",
+      "source_url": "https://anilist.co/anime/191656",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Even the Student Council Has Its Holes!",
+      "aliases": [
+        "Even the Student Council Has Its Holes!",
+        "Seitokai ni mo Ana wa Aru!",
+        "生徒会にも穴はある！",
+        "生穴る",
+        "NamaAnaru",
+        "สภานักเรียนฉบับรั่ว!"
+      ],
+      "raw_score": 75.0,
+      "score_scale": "0-100",
+      "normalized_score": 75.0,
+      "rank": null,
+      "popularity_count": 68632,
+      "media_type": "TV",
+      "episodes": 12,
+      "release_year": 2026,
+      "status": "FINISHED",
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Slice of Life"
+      ],
+      "studios": [
+        "Passione"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 76,
+        "favourites": 1377,
+        "feed": "trending"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "221654",
+      "source_url": "https://anilist.co/anime/221654",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Black Clover Final Season",
+      "aliases": [
+        "Black Clover Final Season",
+        "ブラッククローバー Final Season",
+        "ブラクロ"
+      ],
+      "raw_score": null,
+      "score_scale": "0-100",
+      "normalized_score": null,
+      "rank": null,
+      "popularity_count": 0,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": "NOT_YET_RELEASED",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "mean_score": null,
+        "favourites": 0,
+        "feed": "trending"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "205909",
+      "source_url": "https://anilist.co/anime/205909",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Firefly Wedding",
+      "aliases": [
+        "Firefly Wedding",
+        "Hotaru no Yomeiri",
+        "ホタルの嫁入り",
+        "Les Noces des Lucioles",
+        "วิวาห์แห่งหิ่งห้อย",
+        "ホタ嫁",
+        "HotaYome"
+      ],
+      "raw_score": 77.0,
+      "score_scale": "0-100",
+      "normalized_score": 77.0,
+      "rank": null,
+      "popularity_count": 73249,
+      "media_type": "TV",
+      "episodes": 12,
+      "release_year": 2026,
+      "status": "FINISHED",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "studios": [
+        "david production"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 77,
+        "favourites": 1839,
+        "feed": "trending"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "213805",
+      "source_url": "https://anilist.co/anime/213805",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "The Ramparts of Ice Season 2",
+      "aliases": [
+        "The Ramparts of Ice Season 2",
+        "Koori no Jouheki 2nd Season",
+        "氷の城壁 第2期",
+        "ปราการน้ำแข็งแห่งหัวใจ ซีซั่น 2"
+      ],
+      "raw_score": 86.0,
+      "score_scale": "0-100",
+      "normalized_score": 86.0,
+      "rank": null,
+      "popularity_count": 49647,
+      "media_type": "TV",
+      "episodes": 13,
+      "release_year": 2026,
+      "status": "FINISHED",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "studios": [
+        "Studio KAI"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 86,
+        "favourites": 1613,
+        "feed": "trending"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "21",
+      "source_url": "https://anilist.co/anime/21",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "ONE PIECE",
+      "aliases": [
+        "ONE PIECE",
+        "ONE PIECE",
+        "ONE PIECE",
+        "ワンピース",
+        "海贼王",
+        "וואן פיס",
+        "ون بيس",
+        "วันพีซ",
+        "Vua Hải Tặc",
+        "All'arrembaggio!",
+        "Tutti all'arrembaggio!",
+        "Ντρέηκ, το Κυνήγι του Θησαυρού",
+        "OP",
+        "Ван-Пис"
+      ],
+      "raw_score": 87.0,
+      "score_scale": "0-100",
+      "normalized_score": 87.0,
+      "rank": null,
+      "popularity_count": 780356,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": 1999,
+      "status": "RELEASING",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "studios": [
+        "Toei Animation"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 87,
+        "favourites": 112802,
+        "feed": "trending"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "178083",
+      "source_url": "https://anilist.co/anime/178083",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Tokyo Revengers: War of the Three Titans Arc",
+      "aliases": [
+        "Tokyo Revengers: War of the Three Titans Arc",
+        "Tokyo Revengers: Santen Sensou-hen",
+        "東京リベンジャーズ 三天戦争編",
+        "Tokyo Revengers: Wojna trzech tytanów"
+      ],
+      "raw_score": 77.0,
+      "score_scale": "0-100",
+      "normalized_score": 77.0,
+      "rank": null,
+      "popularity_count": 44984,
+      "media_type": "TV",
+      "episodes": 13,
+      "release_year": 2026,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Drama",
+        "Romance",
+        "Supernatural"
+      ],
+      "studios": [
+        "LIDENFILMS"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 77,
+        "favourites": 840,
+        "feed": "trending"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "180136",
+      "source_url": "https://anilist.co/anime/180136",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "The Exiled Heavy Knight Knows How to Game the System",
+      "aliases": [
+        "The Exiled Heavy Knight Knows How to Game the System",
+        "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+        "追放された転生重騎士はゲーム知識で無双する",
+        "The Exiled Reincarnated Heavy Knight Is Unrivaled in Game Knowledge",
+        "Juukishi",
+        "Kesatria Kelas Berat Tereinkarnasi yang Diasingkan Jadi Tanpa Tanding Dengan Pengetahuan Gimnya",
+        "เกิดใหม่เป็นอัศวินเกราะหนักผู้ถูกขับไล่แต่ใช้ความรู้จากเกมจนไร้เทียมทาน",
+        "Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры"
+      ],
+      "raw_score": 69.0,
+      "score_scale": "0-100",
+      "normalized_score": 69.0,
+      "rank": null,
+      "popularity_count": 84671,
+      "media_type": "TV",
+      "episodes": 26,
+      "release_year": 2026,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "studios": [
+        "GoHands"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 69,
+        "favourites": 1704,
+        "feed": "trending"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "195516",
+      "source_url": "https://anilist.co/anime/195516",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "The Apothecary Diaries Season 3",
+      "aliases": [
+        "The Apothecary Diaries Season 3",
+        "Kusuriya no Hitorigoto 3rd Season",
+        "薬屋のひとりごと 第3期",
+        "Les Carnets de l'Apothicaire Saison 3",
+        "Die Tagebücher der Apothekerin Season 3",
+        "Diários de uma Apotecária 3ª Temporada",
+        "Монолог фармацевта 3",
+        "Los diarios de la boticaria temporada 3",
+        "สืบคดีปริศนา หมอยาตำรับโคมแดง ซีซั่น 3"
+      ],
+      "raw_score": 84.0,
+      "score_scale": "0-100",
+      "normalized_score": 84.0,
+      "rank": null,
+      "popularity_count": 128513,
+      "media_type": "TV",
+      "episodes": 12,
+      "release_year": 2026,
+      "status": "FINISHED",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "studios": [
+        "OLM"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 84,
+        "favourites": 3939,
+        "feed": "trending"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "207329",
+      "source_url": "https://anilist.co/anime/207329",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "aliases": [
+        "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+        "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+        "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+        "The Exiled Cheating Magician Enjoys an Unrestrained Second Life.: I Can Give \"Strengthening Points\" Not Only to Weapons, But Also to Everything, and I Can Unlock the Effect at Any Time of My Will, But are the Rest Okay?",
+        "Chii-Fuyo",
+        "チー付与",
+        "The Laid-Off Cheat-Granting Mage Enjoys a New Life",
+        "จอมเวทมอบพลังโกงผู้ถูกเนรเทศ กับชีวิตที่สองแสนสุข",
+        "Изгнанный читер-чародей наслаждается беззаботной второй жизнью"
+      ],
+      "raw_score": 74.0,
+      "score_scale": "0-100",
+      "normalized_score": 74.0,
+      "rank": null,
+      "popularity_count": 66931,
+      "media_type": "TV",
+      "episodes": 12,
+      "release_year": 2026,
+      "status": "FINISHED",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "studios": [
+        "P.A.WORKS"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 74,
+        "favourites": 1185,
+        "feed": "trending"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "195571",
+      "source_url": "https://anilist.co/anime/195571",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "The Vermilion Mask",
+      "aliases": [
+        "The Vermilion Mask",
+        "Shuiro no Kamen",
+        "朱色の仮面",
+        "หน้ากากสีชาด"
+      ],
+      "raw_score": 68.0,
+      "score_scale": "0-100",
+      "normalized_score": 68.0,
+      "rank": null,
+      "popularity_count": 21797,
+      "media_type": "TV",
+      "episodes": 12,
+      "release_year": 2026,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Drama",
+        "Supernatural"
+      ],
+      "studios": [
+        "100studio"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 68,
+        "favourites": 290,
+        "feed": "trending"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "212888",
+      "source_url": "https://anilist.co/anime/212888",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Overgeared",
+      "aliases": [
+        "Overgeared",
+        "Tempal: Item no Chikara",
+        "テムパル～アイテムの力～",
+        "템빨",
+        "Temppal",
+        "Tempal - Item no Chikara",
+        "โอเวอร์เกียร์"
+      ],
+      "raw_score": 80.0,
+      "score_scale": "0-100",
+      "normalized_score": 80.0,
+      "rank": null,
+      "popularity_count": 98017,
+      "media_type": "ONA",
+      "episodes": 12,
+      "release_year": 2026,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 80,
+        "favourites": 2637,
+        "feed": "trending"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "199007",
+      "source_url": "https://anilist.co/anime/199007",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "#I'm Looking For a Zombie",
+      "aliases": [
+        "#I'm Looking For a Zombie",
+        "#Zombie Sagashitemasu",
+        "#ゾンビさがしてます",
+        "Zommasu",
+        "ゾンます",
+        "#ตามหาซอมบี้",
+        "В поисках зомби"
+      ],
+      "raw_score": 57.0,
+      "score_scale": "0-100",
+      "normalized_score": 57.0,
+      "rank": null,
+      "popularity_count": 13905,
+      "media_type": "TV",
+      "episodes": 12,
+      "release_year": 2026,
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Horror",
+        "Mystery",
+        "Supernatural"
+      ],
+      "studios": [
+        "Studio Comet"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 58,
+        "favourites": 125,
+        "feed": "trending"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "221653",
+      "source_url": "https://anilist.co/anime/221653",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu 2nd Season",
+      "aliases": [
+        "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu 2nd Season",
+        "転生した大聖女は、聖女であることをひた隠す 第2期",
+        "A Tale of the Secret Saint Season 2",
+        "大聖女 2",
+        "Daiseijo 2"
+      ],
+      "raw_score": null,
+      "score_scale": "0-100",
+      "normalized_score": null,
+      "rank": null,
+      "popularity_count": 0,
+      "media_type": null,
+      "episodes": null,
+      "release_year": null,
+      "status": "NOT_YET_RELEASED",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "mean_score": null,
+        "favourites": 0,
+        "feed": "trending"
+      }
+    },
+    {
+      "source_id": "anilist",
+      "source_name": "AniList",
+      "source_record_id": "213457",
+      "source_url": "https://anilist.co/anime/213457",
+      "retrieved_at_utc": "2026-12-26T20:29:27+00:00",
+      "raw_title": "Fool Night",
+      "aliases": [
+        "Fool Night",
+        "Fool Night",
+        "フールナイト",
+        "Ночь дурака",
+        "Ніч дурнів",
+        "คืนพฤกษาสิ้นแสง"
+      ],
+      "raw_score": 82.0,
+      "score_scale": "0-100",
+      "normalized_score": 82.0,
+      "rank": null,
+      "popularity_count": 65619,
+      "media_type": "ONA",
+      "episodes": 12,
+      "release_year": 2026,
+      "status": "FINISHED",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "studios": [
+        "Shaft",
+        "Sunrise"
+      ],
+      "synopsis": null,
+      "extra": {
+        "mean_score": 82,
+        "favourites": 1535,
+        "feed": "trending"
+      }
+    }
+  ],
+  "news": [],
+  "quarantined": []
+}

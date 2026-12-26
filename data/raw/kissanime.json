@@ -1,0 +1,32 @@
+{
+  "telemetry": {
+    "source_id": "kissanime",
+    "source_name": "KissAnime (Archived)",
+    "category": "archived_reference",
+    "target_url": "https://en.wikipedia.org/api/rest_v1/page/summary/KissAnime",
+    "fetcher_mode": "Scrapling Fetcher + Wikipedia Summary API",
+    "status": "defunct_archived",
+    "http_status": 200,
+    "latency_ms": 183.4,
+    "payload_bytes": 2270,
+    "input_records": 0,
+    "accepted_records": 0,
+    "quarantined_records": 0,
+    "skipped_records": 0,
+    "notes": "Original KissAnime shut down on August 14, 2020. This pipeline explicitly refuses to scrape unofficial clone or piracy domains and instead tracks verified archival status via Wikipedia's public summary API.",
+    "retrieved_at_utc": "2026-12-26T20:29:28+00:00",
+    "metadata": {
+      "title": "KissAnime",
+      "description": "Anime-focused file streaming site (2012–2020)",
+      "extract": "KissAnime was an anime-focused file streaming website that hosted links and embedded videos, allowing users to stream or download movies and TV shows for free in violation of copyright laws. It was a sister site to the manga viewing website, KissManga. KissAnime was described as \"one of the world's biggest streaming anime websites\".",
+      "canonical_url": "https://en.wikipedia.org/wiki/KissAnime",
+      "shutdown_date": "2020-08-14",
+      "compliance_policy": "Original KissAnime shut down on August 14, 2020. This pipeline explicitly refuses to scrape unofficial clone or piracy domains and instead tracks verified archival status via Wikipedia's public summary API.",
+      "unofficial_clones_scraped": false,
+      "last_revision_timestamp": "2026-11-24T18:03:27Z"
+    }
+  },
+  "assertions": [],
+  "news": [],
+  "quarantined": []
+}

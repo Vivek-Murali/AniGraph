@@ -1,0 +1,932 @@
+{
+  "telemetry": {
+    "source_id": "ann",
+    "source_name": "Anime News Network",
+    "category": "encyclopedia",
+    "target_url": "https://www.animenewsnetwork.com/encyclopedia/ratings-anime.php?top50=best_bayesian",
+    "fetcher_mode": "Scrapling Fetcher + HTML Table/Feed CSS",
+    "status": "live",
+    "http_status": 200,
+    "latency_ms": 1558.4,
+    "payload_bytes": 386009,
+    "input_records": 30,
+    "accepted_records": 30,
+    "quarantined_records": 0,
+    "skipped_records": 0,
+    "notes": "Ratings table parsed 30/30 anime. Frontpage feed extracted 12 headlines.",
+    "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+    "metadata": {
+      "ratings_http_status": 200,
+      "news_http_status": 200,
+      "news_count": 12,
+      "news_url": "https://www.animenewsnetwork.com/"
+    }
+  },
+  "assertions": [
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "10216",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10216",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Fullmetal Alchemist: Brotherhood",
+      "aliases": [
+        "Fullmetal Alchemist: Brotherhood (TV)"
+      ],
+      "raw_score": 9.07,
+      "score_scale": "0-10",
+      "normalized_score": 90.7,
+      "rank": 1,
+      "popularity_count": 6179,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Fullmetal Alchemist: Brotherhood (TV)",
+        "vote_count": 6179
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "26334",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26334",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Frieren: Beyond Journey's End",
+      "aliases": [
+        "Frieren: Beyond Journey's End (TV)"
+      ],
+      "raw_score": 9.07,
+      "score_scale": "0-10",
+      "normalized_score": 90.7,
+      "rank": 2,
+      "popularity_count": 707,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Frieren: Beyond Journey's End (TV)",
+        "vote_count": 707
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "11770",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=11770",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Steins;Gate",
+      "aliases": [
+        "Steins;Gate (TV)"
+      ],
+      "raw_score": 9.03,
+      "score_scale": "0-10",
+      "normalized_score": 90.3,
+      "rank": 3,
+      "popularity_count": 4923,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Steins;Gate (TV)",
+        "vote_count": 4923
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "9701",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=9701",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Clannad After Story",
+      "aliases": [
+        "Clannad After Story (TV)"
+      ],
+      "raw_score": 9.01,
+      "score_scale": "0-10",
+      "normalized_score": 90.1,
+      "rank": 4,
+      "popularity_count": 5408,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Clannad After Story (TV)",
+        "vote_count": 5408
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "210",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=210",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Rurouni Kenshin: Trust & Betrayal",
+      "aliases": [
+        "Rurouni Kenshin: Trust & Betrayal (OAV)"
+      ],
+      "raw_score": 8.96,
+      "score_scale": "0-10",
+      "normalized_score": 89.6,
+      "rank": 5,
+      "popularity_count": 6720,
+      "media_type": "OAV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Rurouni Kenshin: Trust & Betrayal (OAV)",
+        "vote_count": 6720
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "18171",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18171",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "your name.",
+      "aliases": [
+        "your name. (movie)"
+      ],
+      "raw_score": 8.92,
+      "score_scale": "0-10",
+      "normalized_score": 89.2,
+      "rank": 6,
+      "popularity_count": 1413,
+      "media_type": "MOVIE",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "your name. (movie)",
+        "vote_count": 1413
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "377",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=377",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Spirited Away",
+      "aliases": [
+        "Spirited Away (movie)"
+      ],
+      "raw_score": 8.92,
+      "score_scale": "0-10",
+      "normalized_score": 89.2,
+      "rank": 7,
+      "popularity_count": 10769,
+      "media_type": "MOVIE",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Spirited Away (movie)",
+        "vote_count": 10769
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "9173",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=9173",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Code Geass: Lelouch of the Rebellion R2",
+      "aliases": [
+        "Code Geass: Lelouch of the Rebellion R2 (TV)"
+      ],
+      "raw_score": 8.91,
+      "score_scale": "0-10",
+      "normalized_score": 89.1,
+      "rank": 8,
+      "popularity_count": 8032,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Code Geass: Lelouch of the Rebellion R2 (TV)",
+        "vote_count": 8032
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "13",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Cowboy Bebop",
+      "aliases": [
+        "Cowboy Bebop (TV)"
+      ],
+      "raw_score": 8.89,
+      "score_scale": "0-10",
+      "normalized_score": 88.9,
+      "rank": 9,
+      "popularity_count": 12519,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Cowboy Bebop (TV)",
+        "vote_count": 12519
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "197",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=197",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Princess Mononoke",
+      "aliases": [
+        "Princess Mononoke (movie)"
+      ],
+      "raw_score": 8.86,
+      "score_scale": "0-10",
+      "normalized_score": 88.6,
+      "rank": 10,
+      "popularity_count": 10029,
+      "media_type": "MOVIE",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Princess Mononoke (movie)",
+        "vote_count": 10029
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "15895",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15895",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Mushishi: The Next Chapter",
+      "aliases": [
+        "Mushishi: The Next Chapter (TV)"
+      ],
+      "raw_score": 8.85,
+      "score_scale": "0-10",
+      "normalized_score": 88.5,
+      "rank": 11,
+      "popularity_count": 584,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Mushishi: The Next Chapter (TV)",
+        "vote_count": 584
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "11120",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=11120",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "(The) Disappearance of Haruhi Suzumiya",
+      "aliases": [
+        "(The) Disappearance of Haruhi Suzumiya (movie)"
+      ],
+      "raw_score": 8.84,
+      "score_scale": "0-10",
+      "normalized_score": 88.4,
+      "rank": 12,
+      "popularity_count": 2867,
+      "media_type": "MOVIE",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "(The) Disappearance of Haruhi Suzumiya (movie)",
+        "vote_count": 2867
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "1786",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1786",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "(The) Legend of the Galactic Heroes",
+      "aliases": [
+        "(The) Legend of the Galactic Heroes (OAV)"
+      ],
+      "raw_score": 8.83,
+      "score_scale": "0-10",
+      "normalized_score": 88.3,
+      "rank": 13,
+      "popularity_count": 796,
+      "media_type": "OAV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "(The) Legend of the Galactic Heroes (OAV)",
+        "vote_count": 796
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "5923",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=5923",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Mushi-Shi",
+      "aliases": [
+        "Mushi-Shi (TV)"
+      ],
+      "raw_score": 8.78,
+      "score_scale": "0-10",
+      "normalized_score": 87.8,
+      "rank": 14,
+      "popularity_count": 5077,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Mushi-Shi (TV)",
+        "vote_count": 5077
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "6592",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6592",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Death Note",
+      "aliases": [
+        "Death Note (TV)"
+      ],
+      "raw_score": 8.77,
+      "score_scale": "0-10",
+      "normalized_score": 87.7,
+      "rank": 15,
+      "popularity_count": 13172,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Death Note (TV)",
+        "vote_count": 13172
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "32711",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=32711",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Journal with Witch",
+      "aliases": [
+        "Journal with Witch (TV)"
+      ],
+      "raw_score": 8.76,
+      "score_scale": "0-10",
+      "normalized_score": 87.6,
+      "rank": 16,
+      "popularity_count": 110,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Journal with Witch (TV)",
+        "vote_count": 110
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "32557",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=32557",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "(The) Apothecary Diaries (TV 2)",
+      "aliases": [],
+      "raw_score": 8.75,
+      "score_scale": "0-10",
+      "normalized_score": 87.5,
+      "rank": 17,
+      "popularity_count": 239,
+      "media_type": null,
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "(The) Apothecary Diaries (TV 2)",
+        "vote_count": 239
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "6113",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6113",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Maria Watches Over Us 3rd Season",
+      "aliases": [
+        "Maria Watches Over Us 3rd Season (OAV)"
+      ],
+      "raw_score": 8.75,
+      "score_scale": "0-10",
+      "normalized_score": 87.5,
+      "rank": 18,
+      "popularity_count": 740,
+      "media_type": "OAV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Maria Watches Over Us 3rd Season (OAV)",
+        "vote_count": 740
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "4175",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=4175",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Maria Watches Over Us Season 2: Printemps",
+      "aliases": [
+        "Maria Watches Over Us Season 2: Printemps (TV)"
+      ],
+      "raw_score": 8.73,
+      "score_scale": "0-10",
+      "normalized_score": 87.3,
+      "rank": 19,
+      "popularity_count": 1359,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Maria Watches Over Us Season 2: Printemps (TV)",
+        "vote_count": 1359
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "6704",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6704",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Code Geass: Lelouch of the Rebellion",
+      "aliases": [
+        "Code Geass: Lelouch of the Rebellion (TV)"
+      ],
+      "raw_score": 8.73,
+      "score_scale": "0-10",
+      "normalized_score": 87.3,
+      "rank": 20,
+      "popularity_count": 9350,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Code Geass: Lelouch of the Rebellion (TV)",
+        "vote_count": 9350
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "3750",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3750",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Monster",
+      "aliases": [
+        "Monster (TV)"
+      ],
+      "raw_score": 8.7,
+      "score_scale": "0-10",
+      "normalized_score": 87.0,
+      "rank": 21,
+      "popularity_count": 3587,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Monster (TV)",
+        "vote_count": 3587
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "8495",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=8495",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Ghost in the Shell: Stand Alone Complex 2nd GIG",
+      "aliases": [
+        "Ghost in the Shell: Stand Alone Complex 2nd GIG (TV)"
+      ],
+      "raw_score": 8.67,
+      "score_scale": "0-10",
+      "normalized_score": 86.7,
+      "rank": 22,
+      "popularity_count": 2674,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Ghost in the Shell: Stand Alone Complex 2nd GIG (TV)",
+        "vote_count": 2674
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "12398",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12398",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Bunny Drop",
+      "aliases": [
+        "Bunny Drop (TV)"
+      ],
+      "raw_score": 8.67,
+      "score_scale": "0-10",
+      "normalized_score": 86.7,
+      "rank": 23,
+      "popularity_count": 1862,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Bunny Drop (TV)",
+        "vote_count": 1862
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "16661",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16661",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "A Silent Voice",
+      "aliases": [
+        "A Silent Voice (movie)"
+      ],
+      "raw_score": 8.67,
+      "score_scale": "0-10",
+      "normalized_score": 86.7,
+      "rank": 24,
+      "popularity_count": 790,
+      "media_type": "MOVIE",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "A Silent Voice (movie)",
+        "vote_count": 790
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "9210",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=9210",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Maria Watches Over Us 4th Season",
+      "aliases": [
+        "Maria Watches Over Us 4th Season (TV)"
+      ],
+      "raw_score": 8.67,
+      "score_scale": "0-10",
+      "normalized_score": 86.7,
+      "rank": 25,
+      "popularity_count": 526,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Maria Watches Over Us 4th Season (TV)",
+        "vote_count": 526
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "18952",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18952",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Made in Abyss",
+      "aliases": [
+        "Made in Abyss (TV)"
+      ],
+      "raw_score": 8.66,
+      "score_scale": "0-10",
+      "normalized_score": 86.6,
+      "rank": 26,
+      "popularity_count": 874,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Made in Abyss (TV)",
+        "vote_count": 874
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "12368",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12368",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "anohana: The Flower We Saw That Day",
+      "aliases": [
+        "anohana: The Flower We Saw That Day (TV)"
+      ],
+      "raw_score": 8.66,
+      "score_scale": "0-10",
+      "normalized_score": 86.6,
+      "rank": 27,
+      "popularity_count": 3391,
+      "media_type": "TV",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "anohana: The Flower We Saw That Day (TV)",
+        "vote_count": 3391
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "8421",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=8421",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Evangelion: 2.0 You Can (Not) Advance",
+      "aliases": [
+        "Evangelion: 2.0 You Can (Not) Advance (movie)"
+      ],
+      "raw_score": 8.65,
+      "score_scale": "0-10",
+      "normalized_score": 86.5,
+      "rank": 28,
+      "popularity_count": 2216,
+      "media_type": "MOVIE",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Evangelion: 2.0 You Can (Not) Advance (movie)",
+        "vote_count": 2216
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "16644",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16644",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Gintama (TV 4/2015)",
+      "aliases": [],
+      "raw_score": 8.65,
+      "score_scale": "0-10",
+      "normalized_score": 86.5,
+      "rank": 29,
+      "popularity_count": 201,
+      "media_type": null,
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Gintama (TV 4/2015)",
+        "vote_count": 201
+      }
+    },
+    {
+      "source_id": "ann",
+      "source_name": "Anime News Network",
+      "source_record_id": "152",
+      "source_url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=152",
+      "retrieved_at_utc": "2026-12-26T20:29:23+00:00",
+      "raw_title": "Grave of the Fireflies",
+      "aliases": [
+        "Grave of the Fireflies (movie)"
+      ],
+      "raw_score": 8.65,
+      "score_scale": "0-10",
+      "normalized_score": 86.5,
+      "rank": 30,
+      "popularity_count": 4699,
+      "media_type": "MOVIE",
+      "episodes": null,
+      "release_year": null,
+      "status": null,
+      "genres": [],
+      "studios": [],
+      "synopsis": null,
+      "extra": {
+        "raw_label": "Grave of the Fireflies (movie)",
+        "vote_count": 4699
+      }
+    }
+  ],
+  "news": [
+    {
+      "source_id": "ann",
+      "title": "Black Clover Anime Gets 'Final Season'",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241",
+      "published_at": "2026-12-26T15:14:27+00:00",
+      "category": "news",
+      "summary": null
+    },
+    {
+      "source_id": "ann",
+      "title": "A Tale of the Secret Saint Anime Gets 2nd Season",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238",
+      "published_at": "2026-12-26T14:13:19+00:00",
+      "category": "news",
+      "summary": null
+    },
+    {
+      "source_id": "ann",
+      "title": "Cosmic Princess Kaguya! Film's Spinoff Manga Gets Anime",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-26/cosmic-princess-kaguya-film-spinoff-manga-gets-anime/.245237",
+      "published_at": "2026-12-26T14:04:52+00:00",
+      "category": "news",
+      "summary": null
+    },
+    {
+      "source_id": "ann",
+      "title": "Firefly Wedding Anime Gets 2nd Season in 2027",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
+      "published_at": "2026-12-25T15:00:00+00:00",
+      "category": "news",
+      "summary": null
+    },
+    {
+      "source_id": "ann",
+      "title": "Reincarnated as a Sword Anime Gets 3rd Season",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175",
+      "published_at": "2026-12-23T17:51:19+00:00",
+      "category": "news",
+      "summary": null
+    },
+    {
+      "source_id": "ann",
+      "title": "A Returner's Magic Should Be Special Anime Gets 3rd Season",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174",
+      "published_at": "2026-12-23T17:18:36+00:00",
+      "category": "news",
+      "summary": null
+    },
+    {
+      "source_id": "ann",
+      "title": "Latair the Earth Anime Gets 2nd Season",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165",
+      "published_at": "2026-12-23T15:38:51+00:00",
+      "category": "news",
+      "summary": null
+    },
+    {
+      "source_id": "ann",
+      "title": "Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
+      "published_at": "2026-12-23T03:57:02+00:00",
+      "category": "news",
+      "summary": null
+    },
+    {
+      "source_id": "ann",
+      "title": "Horror Manga Creator Hideshi Hino Dies at 80",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-26/horror-manga-creator-hideshi-hino-dies-at-80/.245246",
+      "published_at": "2026-12-26T18:47:33+00:00",
+      "category": "news",
+      "summary": null
+    },
+    {
+      "source_id": "ann",
+      "title": "Gundam RG XARX-ZERO Anime's New Trailer Unveils More Cast, Mobile Suits",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-26/gundam-rg-xarx-zero-anime-new-trailer-unveils-more-cast-mobile-suits/.245213",
+      "published_at": "2026-12-26T13:35:59+00:00",
+      "category": "news",
+      "summary": null
+    },
+    {
+      "source_id": "ann",
+      "title": "Seven Seas Licenses A Big Rabbit Has Taken a Liking to Me?! Manga, 17 More Titles",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-25/seven-seas-licenses-a-big-rabbit-has-taken-a-liking-to-me-manga-17-more-titles/.244636",
+      "published_at": "2026-12-25T21:55:34+00:00",
+      "category": "news",
+      "summary": null
+    },
+    {
+      "source_id": "ann",
+      "title": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
+      "published_at": "2026-12-25T16:03:48+00:00",
+      "category": "news",
+      "summary": null
+    }
+  ],
+  "quarantined": []
+}

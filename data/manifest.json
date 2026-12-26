@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "snapshot_id": "snap-20261226T202929Z",
+  "created_at_utc": "2026-12-26T20:29:29+00:00",
+  "sources_total": 6,
+  "sources_live": 4,
+  "total_input_records": 115,
+  "total_accepted_records": 114,
+  "total_quarantined_records": 0,
+  "total_skipped_records": 1,
+  "canonical_anime_count": 82,
+  "multi_source_overlap_count": 23,
+  "deduplication_policy": "Alias-seeded exact normalized key match (anilist -> kitsu -> myanimelist -> ann -> anigraph), followed by conservative season-guarded token/substring matching. All SourceAssertions retained.",
+  "file_checksums": {
+    "raw/myanimelist.json": "8215f46032ca163aff6e3a0f87bd6f6204e86a453bacfdd6d4b045530167ce90",
+    "raw/ann.json": "290a7f775e1f6f2eaba52282a7503fbf4fe166ca9781d934816a544a9d43b3b6",
+    "raw/kitsu.json": "f267d383b68b5de41a87ee48802a08e9b41f838f3d42bfc1f04c9d287f89602f",
+    "raw/anilist.json": "322b829f5044dec8313a779e7b4a9d6b9a0c1187ef48ac8fb7d84512cc8bd91d",
+    "raw/anigraph.json": "6eefc1faef80b33e61e2b43945c8d6423f2f5081f7c5def22c27dea6aa70e37f",
+    "raw/kissanime.json": "f4741821e0569f2a5bebfaa4bf6abbc32aa0640b675a462e6857b2754739a440",
+    "latest_snapshot.json": "0128a3b7d56e827b6929afb1920561ec6bd98afddff31f99fae95b3bb10c8311"
+  }
+}

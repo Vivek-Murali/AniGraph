@@ -1,0 +1,42 @@
+{
+  "telemetry": {
+    "source_id": "anigraph",
+    "source_name": "AniGraph (anigraph.xyz)",
+    "category": "discovery_probe",
+    "target_url": "https://anigraph.xyz/",
+    "fetcher_mode": "Scrapling Fetcher + SSR HTML Probe",
+    "status": "spa_shell",
+    "http_status": 200,
+    "latency_ms": 231.6,
+    "payload_bytes": 1394,
+    "input_records": 0,
+    "accepted_records": 0,
+    "quarantined_records": 0,
+    "skipped_records": 0,
+    "notes": "Reached anigraph.xyz (HTTP 200, 1,394 B). Site serves a client-rendered SPA shell (Vite / React SPA, #app mount root) with no SSR anime listing rows; metadata and bundle signals captured honestly.",
+    "retrieved_at_utc": "2026-12-26T20:29:28+00:00",
+    "metadata": {
+      "page_title": "Anigraph",
+      "meta_description": "Anigraph maps how anime and manga connect through shared staff, studios, themes and visual style, and finds what to watch or read next.",
+      "og_title": "Anigraph",
+      "og_description": "Anigraph maps how anime and manga connect through shared staff, studios, themes and visual style, and finds what to watch or read next.",
+      "og_image": null,
+      "canonical_url": "https://anigraph.xyz/",
+      "script_bundles_count": 2,
+      "script_bundles_sample": [
+        "https://under.ninja/script.js",
+        "/assets/index-BOWRAvS6.js"
+      ],
+      "json_ld_count": 0,
+      "tech_signals": [
+        "Vite / React SPA",
+        "#app mount root"
+      ],
+      "html_length": 1274,
+      "ssr_anime_links_found": 0
+    }
+  },
+  "assertions": [],
+  "news": [],
+  "quarantined": []
+}
